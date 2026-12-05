@@ -1,0 +1,26 @@
+THE SHOOTING STAR - Mod para Minecraft Java Forge 1.20.1
+=========================================================
+
+QUE HACE (version 1.0.0)
+- Objeto nuevo: "Stellar Remote" (control de TV con textura propia).
+  Lo encuentras en el creativo (pestanas Herramientas y Combate) o crafteandolo:
+      .  R  .
+      H  G  H        R = redstone, H = lingote de hierro, G = polvo de piedra luminosa
+      H  R  H
+- Con el Stellar Remote en la mano, aprieta H -> se abre la interfaz THE SHOOTING STAR.
+- El interruptor "Cutscenes" se prende y apaga (por ahora es solo adorno).
+- Para salir: H o Esc. La tecla se puede cambiar en Opciones > Controles.
+
+COMO SACAR EL .JAR (elige una)
+
+Opcion A - En tu PC (Windows):
+ 1. Instala Java 17 (JDK): https://adoptium.net  -> "Temurin 17 LTS".
+ 2. Descomprime esta carpeta y haz doble clic en CONSTRUIR.bat
+    (la primera vez descarga Forge y tarda 5-15 minutos).
+ 3. Se abre la carpeta build\libs con TheShootingStar-1.20.1-1.0.0.jar
+ 4. Copia ese .jar a tu carpeta .minecraft\mods y juega con el perfil Forge 1.20.1.
+
+Opcion B - Sin instalar nada (GitHub):
+ 1. Crea un repositorio en github.com y sube todo el contenido de esta carpeta.
+ 2. Ve a la pestana "Actions": se compila solo.
+ 3. Al terminar, descarga "TheShootingStar-jar" (dentro viene el .jar).

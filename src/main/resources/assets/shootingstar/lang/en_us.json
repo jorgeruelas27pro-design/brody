@@ -1,0 +1,9 @@
+{
+  "item.shootingstar.stellar_remote": "Stellar Remote",
+  "item.shootingstar.stellar_remote.desc": "A random TV remote you found lying around.",
+  "item.shootingstar.stellar_remote.hint": "Press [%s] while holding it",
+  "key.shootingstar.open_remote": "Open Stellar Remote",
+  "key.categories.shootingstar": "The Shooting Star",
+  "msg.shootingstar.press_key": "Press [%s] to use the Stellar Remote",
+  "screen.shootingstar.remote": "The Shooting Star"
+}
